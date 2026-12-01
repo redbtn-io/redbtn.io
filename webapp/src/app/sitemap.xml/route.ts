@@ -12,6 +12,11 @@ export async function GET() {
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://redbtn.io/privacy</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://redbtn.io/apps</loc>
     <lastmod>2026-09-16</lastmod>
     <priority>0.8</priority>
