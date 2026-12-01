@@ -230,9 +230,11 @@ html:has(.apps-route) body {
   height: auto;
 }
 
-/* ---- /download: a normal long page, not the locked title-screen surface ---- */
+/* ---- /download and /privacy: normal long pages, not the locked title-screen surface ---- */
 html:has(.download-route),
-html:has(.download-route) body {
+html:has(.download-route) body,
+html:has(.legal-route),
+html:has(.legal-route) body {
   overflow-x: hidden;
   overflow-y: auto;
   height: auto;
