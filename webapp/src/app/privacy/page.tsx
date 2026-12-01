@@ -179,8 +179,7 @@ const SECTIONS: Section[] = [
     id: "contact",
     title: "15. Contact us",
     body: [
-      `Questions or requests about privacy: ${CONTACT_EMAIL}.`,
-      "Mail: REDBTN LLC, 3 Hampton Place, Freeport, NY 11520, United States.",
+      `Send all privacy questions and requests to REDBTN LLC by email at ${CONTACT_EMAIL}.`,
     ],
   },
 ];
