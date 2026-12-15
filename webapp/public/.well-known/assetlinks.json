@@ -7,6 +7,9 @@
       "namespace": "android_app",
       "package_name": "io.redbtn.become",
       "sha256_cert_fingerprints": [
+        "D1:61:FA:25:BE:DF:28:4D:2D:39:B7:FD:D9:C2:F1:9C:36:45:87:E1:9F:1E:45:89:CF:51:DB:F1:7B:F4:E7:7D",
+        "E6:4D:80:59:4E:88:AC:77:F9:8D:A7:CE:CF:F0:46:98:D7:81:6E:14:A4:0C:41:9F:49:16:49:D5:06:6E:9A:01",
+        "EC:CD:32:99:7A:A2:92:BF:08:78:A0:F1:FB:9D:5D:7A:7A:39:39:5E:5A:00:E9:5E:75:31:C5:98:D6:FF:9E:D9",
         "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
       ]
     }

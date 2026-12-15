@@ -55,5 +55,7 @@ check `https://app-site-association.cdn-apple.com/a/v1/redbtn.io` and
 `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://redbtn.io&relation=delegate_permission/common.get_login_creds`.
 
 Current entries: Become (`io.redbtn.become`, Team Y7X4278T48). Its Android
-fingerprint `FA:C6:17:...` is the public React Native debug key used for test
-builds; replace it with the Play App Signing key before a public release.
+statement lists Google Play's three app signing certificates (Play Console, App
+signing, read 2026-12-15) plus `FA:C6:17:...`, the public React Native debug key
+the sideloaded test builds use. Drop that last one once test builds are signed
+with a private key.
